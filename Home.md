@@ -4,6 +4,10 @@ Wiki do Projeto de Gestão de Manutenção de Veículos de Emergência
 
 Bem-vindo à Wiki do Projeto de Gestão de Manutenção de Veículos de Emergência. Este espaço é dedicado a documentar as informações, decisões e resultados do projeto, proporcionando uma visão clara e acessível para todos os membros da equipe e partes interessadas.
 
+## Introdução
+
+O projeto visa desenvolver um sistema eficiente para a gestão e manutenção de veículos de emergência, garantindo uma resposta rápida e adequada às situações de emergência.
+
 ## Índice
 1. [Sprint_01: Visão do Produto](sprint1_visao_produto.md)
 2. [Sprint_02: Definição do Negócio](sprint2_definicao_negocio.md)
@@ -14,8 +18,6 @@ Bem-vindo à Wiki do Projeto de Gestão de Manutenção de Veículos de Emergên
 7. [Sprint_07: Desenvolvimento 03](sprint7_desenvolvimento_03.md)
 
 
+## Autores e Contatos
 
 
-
-
-7. [Sprint7 - Dev 
