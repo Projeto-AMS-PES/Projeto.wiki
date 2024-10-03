@@ -1,6 +1,6 @@
 Wiki do Projeto de Gestão de Manutenção de Veículos de Emergência
 
-# Wiki do Projeto de Gestão de Manutenção de Veículos de Emergência
+# Projeto de Gestão de Manutenção de Veículos de Emergência
 
 Bem-vindo à Wiki do Projeto de Gestão de Manutenção de Veículos de Emergência. Este espaço é dedicado a documentar as informações, decisões e resultados do projeto, proporcionando uma visão clara e acessível para todos os membros da equipe e partes interessadas.
 
@@ -17,7 +17,9 @@ O projeto visa desenvolver um sistema eficiente para a gestão e manutenção de
 6. [Sprint_06: Desenvolvimento 02](SP06.Desenvolvimento02)
 7. [Sprint_07: Desenvolvimento 03](SP07.Desenvolvimento03)
 
+## Notas
 
-## Autores e Contatos
+## Autores e Contactos
+
 
 
