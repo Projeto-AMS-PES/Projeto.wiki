@@ -2,11 +2,11 @@ Wiki do Projeto de Gestão de Manutenção de Veículos de Emergência
 
 # Projeto de Gestão de Manutenção de Veículos de Emergência
 
-Bem-vindo à Wiki do Projeto de Gestão de Manutenção de Veículos de Emergência. Este espaço é dedicado a documentar as informações, decisões e resultados do projeto, proporcionando uma visão clara e acessível para todos os membros da equipe e partes interessadas.
+Bem-vindo à Wiki do Projeto de Gestão de Veículos de Combate a Incêndios. Este espaço é dedicado a documentar as informações, decisões e resultados do projeto, proporcionando uma visão clara e acessível para todos os membros da equipe e partes interessadas.
 
 ## Introdução
 
-O projeto visa desenvolver um sistema eficiente para a gestão e manutenção de veículos de emergência, garantindo uma resposta rápida e adequada às situações de emergência.
+O projeto visa desenvolver um sistema eficiente para a gestão de veículos de emergência, garantindo uma resposta rápida e adequada às situações de emergência.
 
 ## Índice
 1. [Sprint_01: Visão do Produto](SP01.VisaoDoProjeto)
@@ -19,7 +19,9 @@ O projeto visa desenvolver um sistema eficiente para a gestão e manutenção de
 
 ## Notas
 
+
 ## Autores e Contactos
 
+Tiago Vale - a27675@alunos.ipca.pt
 
 
