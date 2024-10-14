@@ -10,7 +10,7 @@ O projeto visa desenvolver um sistema eficiente para a gestão de veículos de e
 
 ## Índice
 1. [Sprint_01: Visão do Produto](SP01.VisaoDoProjeto)
-2. [Sprint_02: Definição do Projeto](SP02.DefiniçãoDoNegócio)
+2. [Sprint_02: Descrição do Projeto](SP02.DefiniçãoDoNegócio)
 3. [Sprint_03: Definição dos Requisitos](SP03.DefiniçãoDosRequisitos)
 4. [Sprint_04: Planeamento Inicial do Projeto](SP04.PlaneamentoInicialDoProjeto)
 5. [Sprint_05: Desenvolvimento 01](SP05.Desenvolvimento01)
